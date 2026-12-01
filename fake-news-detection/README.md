@@ -42,8 +42,8 @@ TF-IDF is fitted inside a scikit-learn `Pipeline` on the training split only, so
 ## Getting started
 
 ```bash
-git clone https://github.com/singaraboinagayathri/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/singaraboinagayathri/Fake-news-detection.git
+cd Fake-news-detection
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
